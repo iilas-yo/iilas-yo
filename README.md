@@ -3,7 +3,7 @@
 i'm fnf coder and beginner developer, i like make games. 
 
 i use:
-| Languages |||
+||Languages||
 |-|-|-|
 |<a href="https://haxe.org/"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/haxe/haxe-original.svg" width="40" alt="haxe logo"/> </a> |<a href="https://www.python.org/"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="50" alt="python logo" width='35'/>| <a href="https://ru.wikipedia.org/wiki/C%2B%2B"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="40" /> </a>|
 | **Haxe** | **Python** (*learning*) | **C++** (*learning*) |
